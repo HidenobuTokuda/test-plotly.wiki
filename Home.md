@@ -1,10 +1,10 @@
-# Welcome to the test-plotly wiki!
+## Welcome to the test-plotly wiki!
 [[link|test2]]
 [[test2]]
 [link2](../blob/main/docs/test2.md?plain=1#L1-L1)
 [link3](../blob/main/docs/test2.md)
 
-# header 2
-## header 2.1
+## header 2
+### header 2.1
 
-# header 3
+## header 3
