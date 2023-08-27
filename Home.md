@@ -1,3 +1,4 @@
+<base target="_blank">
 # Welcome to the test-plotly wiki!
 [[link|test2]]
 [[test2]]
@@ -20,5 +21,3 @@ test inline : ![X](https://latex.codecogs.com/svg.image?\inline&space;&space;X).
 <pre>
 <a href="../blob/main/docs/sample.pdf">test</a>
 </pre>
-
-<base target="_blank">
