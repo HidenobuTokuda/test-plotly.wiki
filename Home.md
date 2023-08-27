@@ -20,3 +20,5 @@ test inline : ![X](https://latex.codecogs.com/svg.image?\inline&space;&space;X).
 <pre>
 <a href="../blob/main/docs/sample.pdf">test</a>
 </pre>
+
+<base target="_blank">
