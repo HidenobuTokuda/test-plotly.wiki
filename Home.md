@@ -16,3 +16,7 @@ test inline : ![X](https://latex.codecogs.com/svg.image?\inline&space;&space;X).
 <img src="https://render.githubusercontent.com/render/math?math=X">
 
 [link4](../blob/main/docs/sample.pdf)
+
+<pre>
+<a href="../blob/main/docs/sample.pdf">test</a>
+</pre>
